@@ -1,0 +1,9 @@
+flowchart LR
+  Client --> Gateway1[Gateway 1 :8080]
+  Client2[Client 2] --> Gateway2[Gateway 2 :8082]
+  Gateway1 --> Coordinator[Coordinator :9000]
+  Gateway2 --> Coordinator
+  Gateway1 --> Backend[Backend :8081]
+  Gateway2 --> Backend
+  Dashboard[Dashboard :3000] --> Gateway1
+  Dashboard --> Gateway2
